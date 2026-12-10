@@ -1,0 +1,25 @@
+@font-face { font-family: Nunito; src: url(fonts/Nunito-Regular.ttf); font-weight: 400; }
+@font-face { font-family: Nunito; src: url(fonts/Nunito-Bold.ttf); font-weight: 700; }
+@font-face { font-family: Nunito; src: url(fonts/Nunito-ExtraBold.ttf); font-weight: 800; }
+:root { --bg: #121212; --card: #1d1d1d; --line: #2a2a2a; --accent: #e5ff1a; --faded: rgba(229,255,26,.38); --text: #d9d9d4; --muted: #8c8c8c; }
+@media (prefers-color-scheme: light) {
+  :root { --bg: #faf9f5; --card: #fff; --line: #e9e7e0; --accent: #657000; --faded: rgba(101,112,0,.45); --text: #2b2b28; --muted: #77746c; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 17px/1.6 Nunito, -apple-system, system-ui, sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 48px 24px 80px; }
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 40px; }
+header img { width: 64px; height: 64px; border-radius: 15px; }
+header a { color: var(--accent); font-weight: 800; font-size: 28px; text-decoration: none; letter-spacing: -.3px; }
+nav { margin-left: auto; display: flex; gap: 18px; }
+nav a { color: var(--muted); font-weight: 700; font-size: 16px; text-decoration: none; }
+nav a[aria-current] { color: var(--accent); }
+h1 { color: var(--accent); font-weight: 800; font-size: 44px; line-height: 1.15; letter-spacing: -.5px; margin: 0 0 24px; }
+h1 .in { color: var(--faded); }
+h2 { color: var(--accent); font-weight: 800; font-size: 22px; margin: 40px 0 8px; }
+a { color: var(--accent); }
+ul { padding-left: 20px; }
+li { margin: 6px 0; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 20px 24px; margin: 16px 0; }
+.muted { color: var(--muted); font-size: 15px; }
+footer { margin-top: 64px; color: var(--muted); font-size: 14px; }
